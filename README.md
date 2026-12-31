@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="96" alt="SaldoSpot icon" /></p>
+
 # SaldoSpot — PayPal Balance & Payment Service
 
 ![SaldoSpot promo](assets/promo/saldospot-promo.gif)
@@ -84,6 +86,11 @@ These are real screenshots of the app running locally with demo data. The custom
 | Phone | | |
 |---|---|---|
 | ![](assets/screenshots/m-01-beranda.png) | ![](assets/screenshots/m-02-order.png) | ![](assets/screenshots/m-03-invoice.png) |
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source code
 
